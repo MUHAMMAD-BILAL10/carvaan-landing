@@ -1,0 +1,13 @@
+# Carvaan Landing Page
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://carvaan.app/sitemap.xml
+
+# Crawl-delay (optional, for polite crawling)
+Crawl-delay: 1
+
+# Block dev/internal paths
+Disallow: /_next/
+Disallow: /api/
